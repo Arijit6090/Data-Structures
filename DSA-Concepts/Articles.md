@@ -1,6 +1,7 @@
 # Check out articles of my Hashnode account:
 - https://arijitkundu.hashnode.dev/
-
+## The Series:
+- https://arijitkundu.hashnode.dev/series/data-structures-and-algorithms-python
 ## The articles in sequence 
 0. Time Complexity: https://arijitkundu.hashnode.dev/everything-about-time-complexity
 1. Space Complexity: https://arijitkundu.hashnode.dev/everything-about-space-complexity
