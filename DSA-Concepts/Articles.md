@@ -13,3 +13,4 @@
 7. Circular Queue: https://arijitkundu.hashnode.dev/circular-queue
 8. Tree, Types of Trees, Traversal of Binary Tree, Binary Search Tree: https://arijitkundu.hashnode.dev/tree-traversal-binary-search-tree-bst
 9. Graph Adjacency List & Matrix: https://arijitkundu.hashnode.dev/graph-list-and-matrix-representation
+10. Searching(BFS & DFS) with Graph Traversal: https://arijitkundu.hashnode.dev/searching-bfs-dfs

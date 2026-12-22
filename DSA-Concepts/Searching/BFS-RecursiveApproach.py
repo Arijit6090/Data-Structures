@@ -1,4 +1,4 @@
-# Aita amar pakamo chilo, Emni kono dorkar nei
+# This is just for my practice and this is not important
 from collections import deque
 
 class Graph:
