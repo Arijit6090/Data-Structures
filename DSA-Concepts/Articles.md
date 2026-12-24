@@ -15,3 +15,4 @@
 9. Graph Adjacency List & Matrix: https://arijitkundu.hashnode.dev/graph-list-and-matrix-representation
 10. Searching(BFS & DFS) with Graph Traversal: https://arijitkundu.hashnode.dev/searching-bfs-dfs
 11. All Sorting Algorithms: https://arijitkundu.hashnode.dev/sorting-algorithms-in-python 
+12. Greedy Algorithms: https://arijitkundu.hashnode.dev/greedy-algorithm-in-dsa
