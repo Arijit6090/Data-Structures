@@ -14,5 +14,6 @@
 8. Tree, Types of Trees, Traversal of Binary Tree, Binary Search Tree: https://arijitkundu.hashnode.dev/tree-traversal-binary-search-tree-bst
 9. Graph Adjacency List & Matrix: https://arijitkundu.hashnode.dev/graph-list-and-matrix-representation
 10. Searching(BFS & DFS) with Graph Traversal: https://arijitkundu.hashnode.dev/searching-bfs-dfs
+10. A. Searching Algorithms: https://arijitkundu.hashnode.dev/searching-algorithms-in-python
 11. All Sorting Algorithms: https://arijitkundu.hashnode.dev/sorting-algorithms-in-python 
 12. Greedy Algorithms: https://arijitkundu.hashnode.dev/greedy-algorithm-in-dsa
