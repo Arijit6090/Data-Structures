@@ -8,6 +8,7 @@
 1. Space Complexity: https://arijitkundu.hashnode.dev/everything-about-space-complexity
 ### Fundamentals
 0. Arrays: https://arijitkundu.hashnode.dev/arrays-in-python
+1. Recursion: https://arijitkundu.hashnode.dev/recursion-in-python
 ### Linked Lists
 0. Singly Linked List: https://arijitkundu.hashnode.dev/singly-linked-list
 1. Doubly Linked List: https://arijitkundu.hashnode.dev/doubly-linked-list
